@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Call Demo</string>
+    
+    <!-- Call UI strings -->
+    <string name="call_duration">00:00</string>
+    <string name="caller_name_hint">Enter caller name</string>
+    <string name="mic_on">Mic On</string>
+    <string name="mic_off">Mic Off</string>
+    <string name="speaker_on">Speaker On</string>
+    <string name="speaker_off">Speaker Off</string>
+    <string name="call">Call</string>
+    <string name="answer">Answer</string>
+    <string name="hangup">Hang Up</string>
+    <string name="incoming_call">Incoming Call</string>
+    <string name="outgoing_call">Calling...</string>
+    <string name="call_in_progress">Call in progress</string>
+    
+    <!-- Service strings -->
+    <string name="call_service_channel_name">Call Service</string>
+    <string name="call_service_channel_description">Manages ongoing calls</string>
+    <string name="call_notification_title">Ongoing Call</string>
+    <string name="call_notification_text">Touch to return to call</string>
+</resources>

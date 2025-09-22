@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="120dp"
+    android:orientation="vertical"
+    android:background="@color/call_background"
+    android:padding="12dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <ImageView
+            android:id="@+id/ivCallIconExp"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_call"
+            android:tint="@color/call_green"
+            android:layout_marginEnd="12dp" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvCallerNameExp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Unknown"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvCallStatusExp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ongoing call"
+                android:textColor="@color/call_gray"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvCallDurationExp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="monospace" />
+
+    </LinearLayout>
+
+    <!-- Control Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@color/call_surface">
+
+        <!-- Mic Toggle -->
+        <ImageButton
+            android:id="@+id/btnMicToggle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_mic_on"
+            android:background="?attr/selectableItemBackground"
+            android:tint="@color/call_blue"
+            android:contentDescription="@string/mic_on"
+            android:scaleType="fitCenter" />
+
+        <!-- Speaker Toggle -->
+        <ImageButton
+            android:id="@+id/btnSpeakerToggle"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_speaker_off"
+            android:background="?attr/selectableItemBackground"
+            android:tint="@color/call_gray"
+            android:contentDescription="@string/speaker_off"
+            android:scaleType="fitCenter" />
+
+        <!-- Return to App -->
+        <ImageButton
+            android:id="@+id/btnReturnToApp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@android:drawable/ic_menu_revert"
+            android:background="?attr/selectableItemBackground"
+            android:tint="@color/call_blue"
+            android:contentDescription="Return to app"
+            android:scaleType="fitCenter" />
+
+        <!-- Hangup -->
+        <ImageButton
+            android:id="@+id/btnHangupExp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_hangup"
+            android:background="?attr/selectableItemBackground"
+            android:tint="@color/call_red"
+            android:contentDescription="@string/hangup"
+            android:scaleType="fitCenter" />
+
+    </LinearLayout>
+
+</LinearLayout>
